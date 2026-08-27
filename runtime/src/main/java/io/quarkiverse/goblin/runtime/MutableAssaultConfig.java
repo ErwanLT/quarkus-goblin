@@ -32,40 +32,95 @@ public class MutableAssaultConfig {
         return mutable;
     }
 
-    public boolean isLatencyEnabled() { return latencyEnabled; }
-    public void setLatencyEnabled(boolean latencyEnabled) { this.latencyEnabled = latencyEnabled; }
+    public boolean isLatencyEnabled() {
+        return latencyEnabled;
+    }
 
-    public boolean isExceptionEnabled() { return exceptionEnabled; }
-    public void setExceptionEnabled(boolean exceptionEnabled) { this.exceptionEnabled = exceptionEnabled; }
+    public void setLatencyEnabled(boolean latencyEnabled) {
+        this.latencyEnabled = latencyEnabled;
+    }
 
-    public boolean isHttpStatusEnabled() { return httpStatusEnabled; }
-    public void setHttpStatusEnabled(boolean httpStatusEnabled) { this.httpStatusEnabled = httpStatusEnabled; }
+    public boolean isExceptionEnabled() {
+        return exceptionEnabled;
+    }
 
-    public boolean isDependencyDegradationEnabled() { return dependencyDegradationEnabled; }
-    public void setDependencyDegradationEnabled(boolean dependencyDegradationEnabled) { this.dependencyDegradationEnabled = dependencyDegradationEnabled; }
+    public void setExceptionEnabled(boolean exceptionEnabled) {
+        this.exceptionEnabled = exceptionEnabled;
+    }
+
+    public boolean isHttpStatusEnabled() {
+        return httpStatusEnabled;
+    }
+
+    public void setHttpStatusEnabled(boolean httpStatusEnabled) {
+        this.httpStatusEnabled = httpStatusEnabled;
+    }
+
+    public boolean isDependencyDegradationEnabled() {
+        return dependencyDegradationEnabled;
+    }
+
+    public void setDependencyDegradationEnabled(boolean dependencyDegradationEnabled) {
+        this.dependencyDegradationEnabled = dependencyDegradationEnabled;
+    }
 
     public boolean hasAnyAssaultEnabled() {
         return latencyEnabled || exceptionEnabled || httpStatusEnabled || dependencyDegradationEnabled;
     }
 
-    public long getLatencyMinMs() { return latencyMinMs; }
-    public void setLatencyMinMs(long latencyMinMs) { this.latencyMinMs = latencyMinMs; }
+    public long getLatencyMinMs() {
+        return latencyMinMs;
+    }
 
-    public long getLatencyMaxMs() { return latencyMaxMs; }
-    public void setLatencyMaxMs(long latencyMaxMs) { this.latencyMaxMs = latencyMaxMs; }
+    public void setLatencyMinMs(long latencyMinMs) {
+        this.latencyMinMs = latencyMinMs;
+    }
 
-    public String getExceptionType() { return exceptionType; }
-    public void setExceptionType(String exceptionType) { this.exceptionType = exceptionType; }
+    public long getLatencyMaxMs() {
+        return latencyMaxMs;
+    }
 
-    public String getExceptionMessage() { return exceptionMessage; }
-    public void setExceptionMessage(String exceptionMessage) { this.exceptionMessage = exceptionMessage; }
+    public void setLatencyMaxMs(long latencyMaxMs) {
+        this.latencyMaxMs = latencyMaxMs;
+    }
 
-    public int getHttpStatusCode() { return httpStatusCode; }
-    public void setHttpStatusCode(int httpStatusCode) { this.httpStatusCode = httpStatusCode; }
+    public String getExceptionType() {
+        return exceptionType;
+    }
 
-    public String getHttpStatusMessage() { return httpStatusMessage; }
-    public void setHttpStatusMessage(String httpStatusMessage) { this.httpStatusMessage = httpStatusMessage; }
+    public void setExceptionType(String exceptionType) {
+        this.exceptionType = exceptionType;
+    }
 
-    public int getTargetLevel() { return targetLevel; }
-    public void setTargetLevel(int targetLevel) { this.targetLevel = Math.max(0, Math.min(100, targetLevel)); }
+    public String getExceptionMessage() {
+        return exceptionMessage;
+    }
+
+    public void setExceptionMessage(String exceptionMessage) {
+        this.exceptionMessage = exceptionMessage;
+    }
+
+    public int getHttpStatusCode() {
+        return httpStatusCode;
+    }
+
+    public void setHttpStatusCode(int httpStatusCode) {
+        this.httpStatusCode = httpStatusCode;
+    }
+
+    public String getHttpStatusMessage() {
+        return httpStatusMessage;
+    }
+
+    public void setHttpStatusMessage(String httpStatusMessage) {
+        this.httpStatusMessage = httpStatusMessage;
+    }
+
+    public int getTargetLevel() {
+        return targetLevel;
+    }
+
+    public void setTargetLevel(int targetLevel) {
+        this.targetLevel = Math.max(0, Math.min(100, targetLevel));
+    }
 }

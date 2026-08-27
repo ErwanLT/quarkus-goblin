@@ -7,8 +7,9 @@ import java.util.concurrent.ThreadLocalRandom;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.enterprise.event.Observes;
 
-import io.quarkus.runtime.StartupEvent;
 import org.jboss.logging.Logger;
+
+import io.quarkus.runtime.StartupEvent;
 
 @ApplicationScoped
 public class AssaultEngine {
@@ -30,7 +31,8 @@ public class AssaultEngine {
             this.active = staticConfig.enabled();
         }
         if (active) {
-            LOG.warnf("Chaos engineering active: %d%% of REST requests subject to assault (latency=%s, exception=%s, httpStatus=%s, dependencyDegradation=%s)",
+            LOG.warnf(
+                    "Chaos engineering active: %d%% of REST requests subject to assault (latency=%s, exception=%s, httpStatus=%s, dependencyDegradation=%s)",
                     mutableConfig.getTargetLevel(),
                     mutableConfig.isLatencyEnabled(),
                     mutableConfig.isExceptionEnabled(),

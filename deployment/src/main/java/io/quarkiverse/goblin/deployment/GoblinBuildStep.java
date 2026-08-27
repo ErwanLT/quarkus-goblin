@@ -1,14 +1,13 @@
 package io.quarkiverse.goblin.deployment;
 
+import io.quarkiverse.goblin.runtime.GoblinConfig;
+import io.quarkiverse.goblin.runtime.GoblinRecorder;
 import io.quarkus.deployment.annotations.BuildStep;
 import io.quarkus.deployment.annotations.ExecutionTime;
 import io.quarkus.deployment.annotations.Record;
-import io.quarkus.deployment.builditem.LaunchModeBuildItem;
 import io.quarkus.deployment.builditem.FeatureBuildItem;
+import io.quarkus.deployment.builditem.LaunchModeBuildItem;
 import io.quarkus.runtime.LaunchMode;
-
-import io.quarkiverse.goblin.runtime.GoblinConfig;
-import io.quarkiverse.goblin.runtime.GoblinRecorder;
 
 public class GoblinBuildStep {
 

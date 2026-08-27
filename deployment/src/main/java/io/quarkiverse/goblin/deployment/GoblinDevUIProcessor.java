@@ -1,13 +1,12 @@
 package io.quarkiverse.goblin.deployment;
 
+import io.quarkiverse.goblin.runtime.GoblinJsonRPCService;
 import io.quarkus.deployment.IsLocalDevelopment;
 import io.quarkus.deployment.annotations.BuildProducer;
 import io.quarkus.deployment.annotations.BuildStep;
 import io.quarkus.devui.spi.JsonRPCProvidersBuildItem;
 import io.quarkus.devui.spi.page.CardPageBuildItem;
 import io.quarkus.devui.spi.page.Page;
-
-import io.quarkiverse.goblin.runtime.GoblinJsonRPCService;
 
 public class GoblinDevUIProcessor {
 
